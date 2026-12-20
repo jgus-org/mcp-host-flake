@@ -4,7 +4,7 @@ A Nix flake that provides `mcp-host`, an MCP server that puts any number of stdi
 
 ## Outputs
 
-`packages.mcp-host`, also `packages.default`, on `x86_64-linux`, `aarch64-linux`, `x86_64-darwin`, and `aarch64-darwin`: `bin/mcp-host`, carrying its own Python interpreter and MCP libraries, so the host needs nothing installed.
+`packages.<system>.mcp-host`, also `packages.<system>.default`, on `x86_64-linux`, `aarch64-linux`, and `aarch64-darwin`: `bin/mcp-host`, carrying its own Python interpreter and MCP libraries, so the host needs nothing installed.
 
 ```sh
 mcp-host /etc/mcp-host/config.json
